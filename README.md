@@ -16,6 +16,7 @@ Focus: **Power Systems & Grid Integration** Â· **Energy Storage (BESS) & BMS** Â
 | **PyBaMM** (`pybamm-team/PyBaMM`) | Added per-step `Step capacity [A.h]` and `Step energy [W.h]` variables resetting at each experiment step across legacy & unified modes | [PR #6368](https://github.com/pybamm-team/PyBaMM/pull/6368) |
 | **PyBOP** (`pybop-team/PyBOP`) | Saved and restored parameter bounds in `Result.save_data()` / `load_data()` so loaded results plot cost surfaces with default bounds | [PR #1064](https://github.com/pybop-team/PyBOP/pull/1064) |
 | **pandapower** (`e2nIEE/pandapower`) | Fixed recycled power-flow (`recycle`) reruns on networks containing HVDC `dcline` elements | [PR #3464](https://github.com/e2nIEE/pandapower/pull/3464) |
+| **pvlib-python** (`pvlib/pvlib-python`) | Fixed sign of `dEgdT` term in `fit_desoto_sandia` so fitted `EgRef` and high-temperature PV power match `calcparams_desoto` | [PR #3069](https://github.com/pvlib/pvlib-python/pull/3069) |
 
 ---
 
